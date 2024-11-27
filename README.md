@@ -16,7 +16,7 @@ Web UI: http://localhost:8282/ — login `admin` / `password`
 ## Use Helm Repo
 
 ```bash
-helm repo add wg-easy https://raw.githubusercontent.com/hansehe/wg-easy-helm/master/helm/charts
+helm repo add wg-easy https://raw.githubusercontent.com/LawiK974/wg-easy-helm/master/helm/charts
 helm repo update
 helm install wg-easy wg-easy/wg-easy
 ```
