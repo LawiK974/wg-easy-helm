@@ -3,7 +3,47 @@ entries:
   wg-easy:
   - apiVersion: v2
     appVersion: "15"
-    created: "2026-05-16T23:49:54.1478614+02:00"
+    created: "2026-11-27T12:18:24.237396161+01:00"
+    description: Wireguard Easy helm chart for Kubernetes
+    digest: 126d445a17ab948c1e1450fe70d2e75d476cc739fba9fca3192b668fc1668e71
+    home: https://github.com/LawiK974/wg-easy-helm
+    icon: https://raw.githubusercontent.com/LawiK974/wg-easy-helm/master/helm/wireguard.png
+    keywords:
+    - wireguard
+    - wg-easy
+    maintainers:
+    - email: loic97429@gmail.com
+      name: LawiK974
+    name: wg-easy
+    sources:
+    - https://github.com/LawiK974/wg-easy-helm
+    type: application
+    urls:
+    - wg-easy-0.2.2.tgz
+    version: 0.2.2
+  - apiVersion: v2
+    appVersion: "14"
+    created: "2026-11-27T12:18:24.23716362+01:00"
+    description: Wireguard Easy helm chart for Kubernetes
+    digest: bb805e32e19c0528a205d187e56fe34d1a47a134c01e08f5be4f9b380e3f95ac
+    home: https://github.com/LawiK974/wg-easy-helm
+    icon: https://raw.githubusercontent.com/LawiK974/wg-easy-helm/master/helm/wireguard.png
+    keywords:
+    - wireguard
+    - wg-easy
+    maintainers:
+    - email: loic97429@gmail.com
+      name: LawiK974
+    name: wg-easy
+    sources:
+    - https://github.com/LawiK974/wg-easy-helm
+    type: application
+    urls:
+    - wg-easy-0.2.1.tgz
+    version: 0.2.1
+  - apiVersion: v2
+    appVersion: "15"
+    created: "2026-11-27T12:18:24.236955379+01:00"
     description: Wireguard Easy helm chart for Kubernetes
     digest: aee8f779ffe663bb181b07dac7c0d7888047d2b0df8f3d22a77a67e63cfc18e1
     home: https://github.com/hansehe/wg-easy-helm
@@ -23,7 +63,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: "14"
-    created: "2026-05-16T23:49:54.1473357+02:00"
+    created: "2026-11-27T12:18:24.236748109+01:00"
     description: Wireguard Easy helm chart for Kubernetes
     digest: 35821b85cba30a6b7daf9dac5688816fa8f2d51cea527d5110afc78984154ee2
     home: https://github.com/hansehe/wg-easy-helm
@@ -43,7 +83,7 @@ entries:
     version: 0.1.5
   - apiVersion: v2
     appVersion: "14"
-    created: "2026-05-16T23:49:54.1468229+02:00"
+    created: "2026-11-27T12:18:24.236529988+01:00"
     description: Wireguard Easy helm chart for Kubernetes
     digest: 9d69d284160846dcb746ae55867195d88f33924e2f20a022548f0fc7dbbdfd1b
     home: https://github.com/hansehe/wg-easy-helm
@@ -63,7 +103,7 @@ entries:
     version: 0.1.4
   - apiVersion: v2
     appVersion: "14"
-    created: "2026-05-16T23:49:54.1456605+02:00"
+    created: "2026-11-27T12:18:24.236328517+01:00"
     description: Wireguard Easy helm chart for Kubernetes
     digest: 87ea8e53719953d123439aa8347db3877311226e0b8d3453d38da261de3ac7bb
     home: https://github.com/hansehe/wg-easy-helm
@@ -82,63 +122,43 @@ entries:
     - wg-easy-0.1.3.tgz
     version: 0.1.3
   - apiVersion: v2
-    appVersion: "9"
-    created: "2026-05-16T23:49:54.1444216+02:00"
+    appVersion: "14"
+    created: "2026-11-27T12:18:24.236097817+01:00"
     description: Wireguard Easy helm chart for Kubernetes
-    digest: 7df2367dc44c7a7534fb496f35b3f0f84dbd85f95ee8a2f164ae0bc81e21c0e0
-    home: https://github.com/hansehe/wg-easy-helm
-    icon: https://raw.githubusercontent.com/hansehe/wg-easy-helm/master/helm/wireguard.png
+    digest: 34fe8e7d8db922ebdd58a45275b681f0e403273fa648d8be25eb9cee3a96cbfb
+    home: https://github.com/LawiK974/wg-easy-helm
+    icon: https://raw.githubusercontent.com/LawiK974/wg-easy-helm/master/helm/wireguard.png
     keywords:
     - wireguard
     - wg-easy
     maintainers:
-    - email: hans.erik.heggem@gmail.com
-      name: hansehe
+    - email: loic97429@gmail.com
+      name: LawiK974
     name: wg-easy
     sources:
-    - https://github.com/hansehe/wg-easy-helm
+    - https://github.com/LawiK974/wg-easy-helm
     type: application
     urls:
     - wg-easy-0.1.2.tgz
     version: 0.1.2
   - apiVersion: v2
-    appVersion: "9"
-    created: "2026-05-16T23:49:54.1433292+02:00"
+    appVersion: "14"
+    created: "2026-11-27T12:18:24.235877316+01:00"
     description: Wireguard Easy helm chart for Kubernetes
-    digest: 82fa13b5814f9f0f9b209f86721affe1a9bee79d309328e99f8c7bfd03dfbe87
-    home: https://github.com/hansehe/wg-easy-helm
-    icon: https://raw.githubusercontent.com/hansehe/wg-easy-helm/master/helm/wireguard.png
+    digest: d8bd0e6ea6cfff1f6a9fea881071f9a68f14e8e3d20292b11d075c83d9ded327
+    home: https://github.com/LawiK974/wg-easy-helm
+    icon: https://raw.githubusercontent.com/LawiK974/wg-easy-helm/master/helm/wireguard.png
     keywords:
     - wireguard
     - wg-easy
     maintainers:
-    - email: hans.erik.heggem@gmail.com
-      name: hansehe
+    - email: loic97429@gmail.com
+      name: LawiK974
     name: wg-easy
     sources:
-    - https://github.com/hansehe/wg-easy-helm
-    type: application
-    urls:
-    - wg-easy-0.1.1.tgz
-    version: 0.1.1
-  - apiVersion: v2
-    appVersion: "9"
-    created: "2026-05-16T23:49:54.14222+02:00"
-    description: Wireguard Easy helm chart for Kubernetes
-    digest: 016e20a07e428bd2750f48da72183f7425489b91cdfd178118f4b0e3739ae8e1
-    home: https://github.com/hansehe/wg-easy-helm
-    icon: https://raw.githubusercontent.com/hansehe/wg-easy-helm/master/helm/wireguard.png
-    keywords:
-    - wireguard
-    - wg-easy
-    maintainers:
-    - email: hans.erik.heggem@gmail.com
-      name: hansehe
-    name: wg-easy
-    sources:
-    - https://github.com/hansehe/wg-easy-helm
+    - https://github.com/LawiK974/wg-easy-helm
     type: application
     urls:
     - wg-easy-0.1.0.tgz
     version: 0.1.0
-generated: "2026-05-16T23:49:54.1406523+02:00"
+generated: "2026-11-27T12:18:24.235559275+01:00"
