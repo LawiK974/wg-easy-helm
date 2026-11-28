@@ -27,6 +27,9 @@ imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
 terminationGracePeriodSeconds: 10
+hostNetwork: false
+# hostNetwork puts the pod in the node netns: the wg-quick MASQUERADE rule then
+# SNATs VPN clients to the node LAN IP instead of the pod cluster IP.
 # INIT_* only applies on first start.
 environmentVariables:
   INSECURE: "true"

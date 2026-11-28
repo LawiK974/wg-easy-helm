@@ -21,6 +21,7 @@ spec:
     {{- end }}
     spec:
       terminationGracePeriodSeconds: {{ .Values.terminationGracePeriodSeconds }}
+      hostNetwork: {{ .Values.hostNetwork }}
     {{- with .Values.imagePullSecrets }}
       imagePullSecrets:
         {{- toYaml . | nindent 8 }}
@@ -59,10 +60,15 @@ spec:
             httpGet:
               path: {{ .Values.healthCheckUrl | quote }}
               port: http-ui
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 6
           readinessProbe:
             httpGet:
               path: {{ .Values.healthCheckUrl | quote }}
               port: http-ui
+            initialDelaySeconds: 10
+            periodSeconds: 10
           resources:
             {{- toYaml .Values.resources | nindent 12 }}
           env:
